@@ -1,0 +1,31 @@
+name: spacore
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9.23
+  - r-base=4.3
+  - r-mclust=6.1.1
+  - c-compiler
+  - setuptools=70.3
+  - wheel
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - --find-links https://data.pyg.org/whl/torch-2.4.0+cu121.html
+      - rpy2==3.5.12
+      - torch==2.4.1+cu121
+      - torch-geometric==2.3.0
+      - torch-scatter==2.1.2+pt24cu121
+      - torch-sparse==0.6.18+pt24cu121
+      - numpy==1.26.4
+      - scipy==1.13.1
+      - pandas==2.2.3
+      - anndata==0.10.8
+      - scanpy==1.10.2
+      - seaborn==0.13.2
+      - matplotlib==3.9.2
+      - numba==0.60.0
+      - scikit-learn==1.5.1
+      - scikit-misc==0.3.1
+      - h5py==3.14.0
+      - pyro-ppl==1.9.1

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spacore"
+version = "0.1.0"
+description = "Spatial multi-omics integration with a boundary-aware residual encoder"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy<2", "scipy", "pandas", "scanpy", "anndata", "torch", "torch-geometric", "scikit-learn", "scikit-misc", "pyro-ppl", "rpy2<3.6", "seaborn"]
+
+[project.scripts]
+spacore = "spacore.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

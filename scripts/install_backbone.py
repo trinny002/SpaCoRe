@@ -1,4 +1,4 @@
-"""Install the pinned SpaMV backbone with the benchmark compatibility patch."""
+"""Install the pinned SpaMV backbone with compatibility and reproducibility patches."""
 
 import hashlib
 import json
@@ -23,6 +23,14 @@ def main():
         for filename, expected in checks.items():
             with urlopen(f"{BASE}/{filename}", timeout=60) as response:
                 source = response.read()
+            if filename == "spamv.py":
+                # Preserve Pyro trace order when deduplicating parameters. Set
+                # iteration order can change gradient norm reductions across runs.
+                trace = b'site["value"].unconstrained() for site in param_capture.trace.nodes.values()'
+                source = source.replace(
+                    b"params = set(" + trace + b")",
+                    b"params = list(dict.fromkeys(" + trace + b"))",
+                )
             if filename == "utils.py":
                 source = source.replace(
                     b"from squidpy.pl import spatial_scatter\n", b""

@@ -1,0 +1,30 @@
+{
+  "config": "Tsoft",
+  "clusters": 14,
+  "seeds": [
+    2026112001,
+    2026112009,
+    2026112006,
+    2026112012,
+    2026112008
+  ],
+  "hyperparameters": {
+    "beta_scale": 1.0,
+    "temperature": 0.5,
+    "learning_rate": 0.001,
+    "second_weight_factor": 1.0
+  },
+  "initial_parameters_sha256": {
+    "2026112001": "a8a9524d35df0dc567e21b30b8facb9eed6a5f2b0fc8461406f712e9374fdfe7",
+    "2026112009": "d4b9630736e9f3577f685df0b1c725d43a91086b8545f7c0f47c0bae609415c8",
+    "2026112006": "7ee61bf17371975bff3650336fb35f35baaab1fd4b333f971ee1eb41f67d3be6",
+    "2026112012": "d16509b7bce38309d504ec1ba423aa8bd2967ca1574886dad9a0e501ac7c5cde",
+    "2026112008": "8b98510756a64b1e12d628d4e0d8a4077c3b63af7a88f68348d5da66e8c08393"
+  },
+  "dataset": "ME13",
+  "source_sha256": {
+    "s1_adata_rna.h5ad": "5e51108e9446f0a5939df197d4c07eae81332856251726ec735a4432a7886a08",
+    "s1_adata_atac.h5ad": "e7991173a6eef32fe9ded64a5ab427e967da0be2b48754025cd8caf3f432125a",
+    "me13_mask.tsv": "3fd7d769f3a7eb3acfa7d73d216dc44a2e3d4459920d6f02f1f30229cb55b695"
+  }
+}
